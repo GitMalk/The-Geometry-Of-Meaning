@@ -1,4 +1,4 @@
-# The-Geometry-Of-Meaning
+# The Geometry Of Meaning
 
 This notebook teaches the ideas behind modern semantic search and RAG systems:  
 
