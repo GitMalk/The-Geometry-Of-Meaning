@@ -11,7 +11,7 @@ This notebook teaches the ideas behind modern semantic search and RAG systems:
 
 Starting from first principles, this notebook series teaches how raw data becomes shared business meaning
 
-— treating measures as functions, 
+- treating measures as functions, 
 - dimensions as coordinate axes,
 - and star schemas as their foundation
 - and guides you through building a working Python semantic engine driven by filter context.
